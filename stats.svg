@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" font-family="monospace,sans-serif" fill="#f5f1e6">
+<rect width="960" height="200" fill="#20231f"/><path d="M320 25V135M640 25V135" stroke="#757568"/>
+<g font-size="24" fill="#ff784e"><text x="30" y="48">星标 / STARS</text><text x="350" y="48">下载 / ASSETS</text><text x="670" y="48">提交 / COMMITS</text></g>
+<g font-size="62"><text x="30" y="119">4</text><text x="350" y="119">65</text><text x="670" y="119">132</text></g>
+<text x="30" y="177" font-size="20">2026-12-26　/　04 REPOS　 ·　仓鼠轮值中，请勿投喂 Bug</text><rect x="816" y="156" width="106" height="24" stroke="#aaa" fill="none"/><rect x="820" y="160" height="16" width="92" fill="#ff542e"><animate attributeName="width" values="12;92;12" dur="6s" repeatCount="indefinite"/></rect></svg>
